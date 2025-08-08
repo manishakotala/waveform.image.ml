@@ -1,0 +1,8 @@
+# image output directory
+/images/
+
+# Python
+*.pyc 
+
+#VS Code
+.vscode
